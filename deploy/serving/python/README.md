@@ -70,3 +70,4 @@ python deploy/serving/python/web_service.py --model_dir output_inference/yolov3_
 ```commandline
 python deploy/serving/python/pipeline_http_client.py --image_file demo/000000014439.jpg
 ```
+
